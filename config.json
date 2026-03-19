@@ -1,0 +1,18 @@
+{
+    "ip": "10.36.132.139",
+    "port": "8888",
+    "selected": [
+        "CPU Core #2 Distance to TjMax [/intelcpu/0/temperature/10]: 42.0 \u00b0C",
+        "CPU Total [/intelcpu/0/load/0]: 23.6 %",
+        "GPU Core [/gpu-nvidia/0/temperature/0]: 47.0 \u00b0C",
+        "GPU Core [/gpu-nvidia/0/load/0]: 1.0 %",
+        "Memory [/ram/load/0]: 56.5 %",
+        "Memory Used [/ram/data/0]: 18.0 GB",
+        "Download Speed [/nic/%7BCFC693D5-FED9-4F5B-A827-B50E9294FC63%7D/throughput/8]: 6.5 KB/s",
+        "Upload Speed [/nic/%7BCFC693D5-FED9-4F5B-A827-B50E9294FC63%7D/throughput/7]: 13.9 KB/s",
+        "Used Space [/hdd/0/load/0]: 38.9 %",
+        "Used Space [/hdd/1/load/0]: 18.1 %",
+        "Used Space [/nvme/2/load/0]: 80.9 %",
+        "Used Space [/nvme/3/load/0]: 81.8 %"
+    ]
+}
